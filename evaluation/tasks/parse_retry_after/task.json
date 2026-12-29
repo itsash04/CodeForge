@@ -1,0 +1,6 @@
+{
+  "id": "parse_retry_after",
+  "title": "Parse a Retry-After value",
+  "description": "Fix parse_retry_after(value) so it parses a string containing a non-negative integer number of seconds, tolerates surrounding whitespace, and returns 0 for invalid, empty, or negative values. Do not raise for malformed input.",
+  "entrypoint": "retry_after.py"
+}

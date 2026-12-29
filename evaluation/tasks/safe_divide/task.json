@@ -1,0 +1,6 @@
+{
+  "id": "safe_divide",
+  "title": "Handle division by zero safely",
+  "description": "Fix safe_divide(numerator, denominator) so it returns the numeric quotient as a float, and returns None when denominator is zero. Keep the public function name and signature.",
+  "entrypoint": "safe_divide.py"
+}

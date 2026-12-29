@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Local configuration and state
+.env
+.codeforge/
+.codeforge-home/
+*.sqlite3
+
+# Editors / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Node (if a frontend is added later)
+node_modules/
+
+# Coverage
+.coverage
+htmlcov/

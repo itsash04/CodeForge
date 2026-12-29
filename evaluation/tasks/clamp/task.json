@@ -1,0 +1,6 @@
+{
+  "id": "clamp",
+  "title": "Clamp numeric input",
+  "description": "Fix clamp(value, lower, upper) so it returns value bounded inclusively between lower and upper. Raise ValueError when lower is greater than upper.",
+  "entrypoint": "clamp.py"
+}
